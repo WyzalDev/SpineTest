@@ -1,0 +1,592 @@
+fileFormatVersion: 2
+guid: e419e63a5943fd246b0fc06d6ff71b92
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4832555276689681451
+    second: WaterHitAdj_0
+  - first:
+      213: -8444295578875578423
+    second: WaterHitAdj_1
+  - first:
+      213: -184999148552825197
+    second: WaterHitAdj_2
+  - first:
+      213: -694114620682196642
+    second: WaterHitAdj_3
+  - first:
+      213: 702878937517085820
+    second: WaterHitAdj_4
+  - first:
+      213: -5554780956136335002
+    second: WaterHitAdj_5
+  - first:
+      213: 9040058823753320511
+    second: WaterHitAdj_6
+  - first:
+      213: -4533854505683918344
+    second: WaterHitAdj_7
+  - first:
+      213: 6079111526578806933
+    second: WaterHitAdj_8
+  - first:
+      213: 5013058861096633455
+    second: WaterHitAdj_9
+  - first:
+      213: -3955526215155465513
+    second: WaterHitAdj_10
+  - first:
+      213: -8871163264427174828
+    second: WaterHitAdj_11
+  - first:
+      213: 1755639452043380809
+    second: WaterHitAdj_12
+  - first:
+      213: -1078998596678143525
+    second: WaterHitAdj_13
+  - first:
+      213: 10488105354213161
+    second: WaterHitAdj_14
+  - first:
+      213: -1776520939975419878
+    second: WaterHitAdj_15
+  - first:
+      213: -8452231382239442111
+    second: WaterHitAdj_16
+  - first:
+      213: -6065533329033353023
+    second: WaterHitAdj_17
+  - first:
+      213: -2486782924597152073
+    second: WaterHitAdj_18
+  - first:
+      213: -4711225201097334576
+    second: WaterHitAdj_19
+  - first:
+      213: -2286083144650685184
+    second: WaterHitAdj_20
+  - first:
+      213: 8809665973113549887
+    second: WaterHitAdj_21
+  - first:
+      213: -3133115700209876521
+    second: WaterHitAdj_22
+  - first:
+      213: -5792653422213535131
+    second: WaterHitAdj_23
+  - first:
+      213: -2878965156551586963
+    second: WaterHitAdj_24
+  - first:
+      213: -2557358353412545001
+    second: WaterHitAdj_25
+  - first:
+      213: 7664823240441250355
+    second: WaterHitAdj_26
+  - first:
+      213: 2350796107827278681
+    second: WaterHitAdj_27
+  - first:
+      213: -5570003869012463461
+    second: WaterHitAdj_28
+  - first:
+      213: 5824829806941848749
+    second: WaterHitAdj_29
+  - first:
+      213: -5315012704856291180
+    second: WaterHitAdj_30
+  - first:
+      213: 2654722838513367273
+    second: WaterHitAdj_31
+  - first:
+      213: 179947414899740216
+    second: WaterHitAdj_32
+  - first:
+      213: -7927904122329611314
+    second: WaterHitAdj_33
+  - first:
+      213: -4895879161812716590
+    second: WaterHitAdj_34
+  - first:
+      213: 2241083468432053633
+    second: WaterHitAdj_35
+  - first:
+      213: -3466967416716264971
+    second: WaterHitAdj_36
+  - first:
+      213: -748833813812958759
+    second: WaterHitAdj_37
+  - first:
+      213: 1483509691993707440
+    second: WaterHitAdj_38
+  - first:
+      213: 929528029555037680
+    second: WaterHitAdj_39
+  - first:
+      213: -3163005519161432953
+    second: WaterHitAdj_40
+  - first:
+      213: 3848707703595632597
+    second: WaterHitAdj_41
+  - first:
+      213: -49522103973921376
+    second: WaterHitAdj_42
+  - first:
+      213: 7598931341876348116
+    second: WaterHitAdj_43
+  - first:
+      213: 2758031335539978432
+    second: WaterHitAdj_44
+  - first:
+      213: -3313422418154401100
+    second: WaterHitAdj_45
+  - first:
+      213: 4372629101565125990
+    second: WaterHitAdj_46
+  - first:
+      213: -6458916351666242930
+    second: WaterHitAdj_47
+  - first:
+      213: 4189817171704035353
+    second: WaterHitAdj_48
+  - first:
+      213: 209343117797156171
+    second: WaterHitAdj_49
+  - first:
+      213: 6212521270611180535
+    second: WaterHitAdj_50
+  - first:
+      213: 861011826471631643
+    second: WaterHitAdj_51
+  - first:
+      213: 7227093527561380889
+    second: WaterHitAdj_52
+  - first:
+      213: 4234102190759836806
+    second: WaterHitAdj_53
+  - first:
+      213: -5094124292886722251
+    second: WaterHitAdj_54
+  - first:
+      213: -7548844192889886998
+    second: WaterHitAdj_55
+  - first:
+      213: 6091678396883747779
+    second: WaterHitAdj_56
+  - first:
+      213: 5177892010178854706
+    second: WaterHitAdj_57
+  - first:
+      213: -2696220652344410260
+    second: WaterHitAdj_58
+  - first:
+      213: -2642402524318875061
+    second: WaterHitAdj_59
+  - first:
+      213: 5625491825658802410
+    second: WaterHitAdj_60
+  - first:
+      213: -8111798129220675277
+    second: WaterHitAdj_61
+  - first:
+      213: -195596121232071128
+    second: WaterHitAdj_62
+  - first:
+      213: 2459786088261226864
+    second: WaterHitAdj_63
+  - first:
+      213: -7943210155830191934
+    second: WaterHitAdj_64
+  - first:
+      213: -6022530586436998938
+    second: WaterHitAdj_65
+  - first:
+      213: 9166623938696999294
+    second: WaterHitAdj_66
+  - first:
+      213: -3360247345903299335
+    second: WaterHitAdj_67
+  - first:
+      213: -5570307382497283998
+    second: WaterHitAdj_68
+  - first:
+      213: -536812521976869384
+    second: WaterHitAdj_69
+  - first:
+      213: -1042780733041598576
+    second: WaterHitAdj_70
+  - first:
+      213: 1731330870601772424
+    second: WaterHitAdj_71
+  - first:
+      213: 2285119805372802886
+    second: WaterHitAdj_72
+  - first:
+      213: 4748930305449747766
+    second: WaterHitAdj_73
+  - first:
+      213: -5881125770966300943
+    second: WaterHitAdj_74
+  - first:
+      213: -6351094603278245876
+    second: WaterHitAdj_75
+  - first:
+      213: 5676030788016046586
+    second: WaterHitAdj_76
+  - first:
+      213: -709889552500730440
+    second: WaterHitAdj_77
+  - first:
+      213: 217467246981079074
+    second: WaterHitAdj_78
+  - first:
+      213: 8635771025058815361
+    second: WaterHitAdj_79
+  - first:
+      213: -2090750354374937923
+    second: WaterHitAdj_80
+  - first:
+      213: -5186594076515570615
+    second: WaterHitAdj_81
+  - first:
+      213: 8183151384416941885
+    second: WaterHitAdj_82
+  - first:
+      213: 7092609945343183325
+    second: WaterHitAdj_83
+  - first:
+      213: -2183286816303536786
+    second: WaterHitAdj_84
+  - first:
+      213: -5435589456542532745
+    second: WaterHitAdj_85
+  - first:
+      213: 2097413457571062590
+    second: WaterHitAdj_86
+  - first:
+      213: 5607655057053800552
+    second: WaterHitAdj_87
+  - first:
+      213: 8285988732186074169
+    second: WaterHitAdj_88
+  - first:
+      213: 3506479953372580351
+    second: WaterHitAdj_89
+  - first:
+      213: 644782655694964794
+    second: WaterHitAdj_90
+  - first:
+      213: -182394384110816341
+    second: WaterHitAdj_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WaterHit_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 394
+        width: 475
+        height: 394
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3d87f64905fecb0800000000000000
+      internalID: -4832555276689681451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterHit_1
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 394
+        width: 475
+        height: 394
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c738ba29e5dfca80800000000000000
+      internalID: -8444295578875578423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterHit_2
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 394
+        width: 475
+        height: 394
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39652ca2140ce6df0800000000000000
+      internalID: -184999148552825197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterHit_3
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 394
+        width: 475
+        height: 394
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5925d81e620e56f0800000000000000
+      internalID: -694114620682196642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterHit_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 475
+        height: 394
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c745fce6ba021c900800000000000000
+      internalID: 702878937517085820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterHit_5
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 0
+        width: 475
+        height: 394
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6699360a62479e2b0800000000000000
+      internalID: -5554780956136335002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterHit_6
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 0
+        width: 475
+        height: 394
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f38c37a9a9db47d70800000000000000
+      internalID: 9040058823753320511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterHit_7
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 0
+        width: 475
+        height: 394
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1e76539538411c0800000000000000
+      internalID: -4533854505683918344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6eed620244ba1f7488540cc5e490fd5d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":475.0,"y":394.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      WaterHit_0: -4832555276689681451
+      WaterHit_1: -8444295578875578423
+      WaterHit_2: -184999148552825197
+      WaterHit_3: -694114620682196642
+      WaterHit_4: 702878937517085820
+      WaterHit_5: -5554780956136335002
+      WaterHit_6: 9040058823753320511
+      WaterHit_7: -4533854505683918344
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
