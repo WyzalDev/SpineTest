@@ -6,8 +6,11 @@ Create animations for [TDS](https://play.google.com/store/apps/details?id=com.pl
 2. Muscleman Mob - create animation for enemy, that runs to player and attacks him with board (melee attack). VFX for damage to tower create with Particle System.
 3. Animations must fit to the TDS game style.
 ## Presentation
-Video presentation of result locates in "Recordings" folder.
+MP4 video presentation of result with better FPS locates in "Recordings" folder.
 ## Used Tools
 Unity, C#, Particle System, Skinning Editor, Animator and Unity Animation Tool, DoTween.
 ### External Tools
 Photoshop, Krita, Illustrator.
+
+## Result
+![Video](Recordings/Movie_Gameplay.gif)
